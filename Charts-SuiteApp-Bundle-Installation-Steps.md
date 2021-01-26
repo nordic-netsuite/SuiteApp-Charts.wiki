@@ -25,9 +25,7 @@ Alterview Charts Installation Guide
 Please refer to Alterview Charts User Guide for information on how to use the product, which you can find in the menu tab Online Help à User Guides.
 
 # Charts with Navigator
-=====================
-
-*Alterview Charts *can be added with SuiteApp *Alterview Navigator*, which is installed in a separate bundle.  *Alterview Navigator* does not include a custom role for configuring the navigator, instead the configurations are done from the role *Alterview Charts Administrator*.
+Alterview Charts can be added with SuiteApp Alterview Navigator, which is installed in a separate bundle.  Alterview Navigator does not include a custom role for configuring the navigator, instead the configurations are done from the role *Alterview Charts Administrator*.
 
 ## Install the Alterview Navigator bundle
 
@@ -46,6 +44,6 @@ Please refer to Alterview Charts User Guide for information on how to use the pr
 
 7. Answer "OK" to the question "Are you sure?" to start the installation
 
-**2. ****Install the Alterview Project Navigator bundle (containing prebuilt navigators)**
+**Install the Alterview Project Navigator bundle (containing prebuilt navigators)**
 
 1. Repeat the steps above for bundle "204176" to install preconfigured navigators.
